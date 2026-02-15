@@ -1,0 +1,18 @@
+* {
+  font-family: "poppins", sans-serif;
+}
+.font-bangla {
+  font-family: "Hind Siliguri", sans-serif;
+}
+
+/* Active State for Lesson Buttons */
+.lesson-btn.active {
+  background-color: #422ad5 !important;
+  color: white !important;
+  border-color: #422ad5 !important;
+}
+
+/* Card Hover Effects */
+.card:hover {
+  transform: translateY(-5px);
+}
